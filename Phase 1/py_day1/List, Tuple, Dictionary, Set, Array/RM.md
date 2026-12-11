@@ -1,7 +1,3 @@
-## Why it matters
-
-Programs hold groups of data: students, prices, settings, unique IDs. Each collection type fits a different job, and picking the right one makes code shorter, faster, and safer. JSON maps directly onto these types: a JSON array becomes a `list` and a JSON object becomes a `dict`. Modules 4, 5, and 10 depend on this.
-
 ## The 5 types at a glance
 
 | Feature | List | Tuple | Dict | Set | Array (`array` module) |
