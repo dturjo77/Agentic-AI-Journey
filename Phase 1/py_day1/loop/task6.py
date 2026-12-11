@@ -5,6 +5,7 @@ for n in numbers:
         print("First even number:", n)
         break                     # no need to check the rest
 
+
 # --- 6B: "while True" with break (menu/retry pattern) ---
 while True:
     cmd = input("Command (hi/quit): ").strip().lower()
