@@ -1,18 +1,4 @@
-# Module 2: Loops (about 45 min, detailed)
-
-**Files:** create `m02_loops.py` for the parts and `task02.py` for the mini task. Predict each output before you run it.
-
-## Why it matters
-
-Loops repeat work without copy-pasting code. You use them to:
-
-- process every row in a file
-- validate input until it's correct
-- search a list
-- retry a failed operation
-- walk through JSON-shaped data
-
-Modules 3 to 10 all use loops. Lists, dicts, comprehensions, and file reading build directly on `for` and `while`.
+# Module 2: Loops
 
 ## Part 1: `for` loop basics
 
@@ -378,4 +364,3 @@ git commit -m "Add module 2: loops and case studies"
 git push
 ```
 
-Paste any task whose output you can't explain, or say **next** for Module 3 (Lists & Dictionaries).
