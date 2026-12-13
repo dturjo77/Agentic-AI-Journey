@@ -30,6 +30,11 @@ print("-" * 20)
 
 # Fix: use None as the default and create the list inside
 def add_task(task, tasks=None):
+    """Add a task to a list of tasks.
+
+    task -- the task to add
+    tasks -- the list of tasks (default: None)
+    """
     if tasks is None:
         tasks = []
     tasks.append(task)
@@ -37,3 +42,4 @@ def add_task(task, tasks=None):
 
 print(add_task("a"))        # ['a']
 print(add_task("b"))        # ['b']
+print(add_task.__doc__)
