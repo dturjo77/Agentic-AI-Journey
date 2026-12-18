@@ -154,15 +154,35 @@ counts = {}
 for ch in "banana":
     counts[ch] = counts.get(ch, 0) + 1
 print(counts)                        # {'b': 1, 'a': 3, 'n': 2}
+"""
+current_count = counts.get(ch, 0)
+new_count = current_count + 1
+counts[ch] = new_count
+"""
 
 groups = {}
 for word in ["apple", "avocado", "banana", "blueberry", "cherry"]:
     groups.setdefault(word[0], []).append(word)   # create list if missing
 print(groups)
 
+"""
+groups = {}
+
+for word in ["apple", "avocado", "banana", "blueberry", "cherry"]:
+
+    first_letter = word[0]
+
+    if first_letter not in groups:
+        groups[first_letter] = []
+
+    groups[first_letter].append(word)
+"""
+
 # --- 3F: sorting a dict ---
 marks = {"Ana": 78, "Rafi": 91, "Mim": 65}
-by_mark = sorted(marks.items(), key=lambda kv: kv [git-scm](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup), reverse=True)
+
+by_mark = sorted(marks.items(), key=lambda kv: kv[1], reverse=True)
+
 print(by_mark)                       # list of (name, mark) tuples
 ```
 
@@ -302,10 +322,13 @@ print(queue.popleft())                         # a
 
 ```python
 scores = {"Ana": 78, "Rafi": 91, "Mim": 65, "Tuhin": 88}
-ranking = sorted(scores.items(), key=lambda kv: kv [git-scm](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup), reverse=True)
+
+ranking = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
+
 for rank, (name, score) in enumerate(ranking, start=1):
     print(rank, name, score)
-top3 = ranking[:3]                             # slicing the sorted list
+
+top3 = ranking[:3]
 print(top3)
 ```
 
